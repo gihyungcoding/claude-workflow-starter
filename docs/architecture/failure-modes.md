@@ -115,3 +115,6 @@ target 이 이 파일), `/wf-retro` 에서 사람이 승인하면 더한다. `py
 |---|---|---|
 | `screen_specific_rules` | 시안의 화면 고유 클래스·맥락 규칙(`.plain .appbar` 같은)이 빠지지 않았다 — Phase 3 에서 시안과 나란히 대조 | ticket-booking TASK-018 RC-3 |
 | `state_screens` | 시안의 상태 화면(빈·오류·만료)마다 같은 요소가 있다 | ticket-booking TASK-018 RC-3 |
+| `focus_visible` | 라이브러리 기본 상호작용 표시(포커스 링·비활성 표시)를 시안 값으로 바꾼 부품에서 Tab 포커스가 눈에 보인다 — 기본 클래스의 `outline-none` 등이 남아 새 외곽선의 모양을 지우지 않는다. 정지 화면 값 대조와 별도로 Tab 으로 상태를 만들어 본다 | ssirleague TASK-002 RC-3 |
+| `desktop_rules` | 시안의 데스크톱 전용 규칙(`desktop.css` — 머리 내용 폭·버튼 높이·블록 안 버튼 폭·앱바 유무)이 데스크톱 폭에서 적용된다 — 시안 `audit.html` 측정을 1280 에서 앱에 돌려 위반 0 | ssirleague TASK-003 RC-2 |
+| `override_contract` | 부품 기본값에 반응형(`lg:`)·맥락(`in-data-*`) 변종을 넣어도 호출자의 접두어 없는 `className` 이 모든 폭·맥락에서 기본값을 대신한다 — 병합 결과(`cn`)에 같은 속성의 변종 클래스가 남지 않는지 본다 | ssirleague TASK-003 RC-2 |
